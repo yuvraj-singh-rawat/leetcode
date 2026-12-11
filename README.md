@@ -38,6 +38,7 @@
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/yuvraj-singh-rawat/leetcode/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 | [1539-kth-missing-positive-number](https://github.com/yuvraj-singh-rawat/leetcode/tree/master/1539-kth-missing-positive-number) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/yuvraj-singh-rawat/leetcode/tree/master/1979-find-greatest-common-divisor-of-array) |
+| [2404-most-frequent-even-element](https://github.com/yuvraj-singh-rawat/leetcode/tree/master/2404-most-frequent-even-element) |
 | [2643-row-with-maximum-ones](https://github.com/yuvraj-singh-rawat/leetcode/tree/master/2643-row-with-maximum-ones) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/yuvraj-singh-rawat/leetcode/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/yuvraj-singh-rawat/leetcode/tree/master/3471-find-the-largest-almost-missing-integer) |
@@ -194,6 +195,7 @@
 | [0496-next-greater-element-i](https://github.com/yuvraj-singh-rawat/leetcode/tree/master/0496-next-greater-element-i) |
 | [0981-time-based-key-value-store](https://github.com/yuvraj-singh-rawat/leetcode/tree/master/0981-time-based-key-value-store) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/yuvraj-singh-rawat/leetcode/tree/master/1781-sum-of-beauty-of-all-substrings) |
+| [2404-most-frequent-even-element](https://github.com/yuvraj-singh-rawat/leetcode/tree/master/2404-most-frequent-even-element) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/yuvraj-singh-rawat/leetcode/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/yuvraj-singh-rawat/leetcode/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3325-count-substrings-with-k-frequency-characters-i](https://github.com/yuvraj-singh-rawat/leetcode/tree/master/3325-count-substrings-with-k-frequency-characters-i) |
@@ -230,6 +232,7 @@
 | ------- |
 | [0451-sort-characters-by-frequency](https://github.com/yuvraj-singh-rawat/leetcode/tree/master/0451-sort-characters-by-frequency) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/yuvraj-singh-rawat/leetcode/tree/master/1781-sum-of-beauty-of-all-substrings) |
+| [2404-most-frequent-even-element](https://github.com/yuvraj-singh-rawat/leetcode/tree/master/2404-most-frequent-even-element) |
 ## Linked List
 |  |
 | ------- |
